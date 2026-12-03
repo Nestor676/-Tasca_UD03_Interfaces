@@ -4,10 +4,12 @@
  */
 package com.mycompany.tasca_ud03.eventos;
 
+import java.util.EventListener;
+
 /**
  *
  * @author Alumne
  */
-public interface AlarmaListener {
-    
+public interface AlarmaListener extends EventListener{
+    void alarmaActivada(AlarmaEvent evento);
 }
